@@ -18,8 +18,10 @@ public class Main {
         xogo.insertarPartida(d);
 
 
-        Bson b = new BasicDBObject(, );
         xogo.buscarPartida();
+
+
+        xogo.buscarPartidaMaisCurta(d);
 
 
 
